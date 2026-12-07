@@ -6,6 +6,7 @@
 [![Platform: macOS](https://img.shields.io/badge/platform-macOS-lightgrey.svg)](#安装)
 [![MCP: stdio](https://img.shields.io/badge/MCP-stdio-blueviolet.svg)](https://modelcontextprotocol.io)
 [![Release](https://img.shields.io/github/v/release/cygnusyang/bitcoffer-plugins?label=release)](https://github.com/cygnusyang/bitcoffer-plugins/releases)
+[![cygnusyang/bitcoffer-plugins MCP server](https://glama.ai/mcp/servers/cygnusyang/bitcoffer-plugins/badges/score.svg)](https://glama.ai/mcp/servers/cygnusyang/bitcoffer-plugins)
 
 **把密码交给编码 agent，但不让它看见密码。**
 
