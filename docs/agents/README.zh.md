@@ -27,6 +27,7 @@
 | Codex | `~/.codex/config.toml` | `AGENTS.md` | [codex.zh.md](codex.zh.md) |
 | Cursor | `~/.cursor/mcp.json` | `AGENTS.md` / `.cursor/rules/` | [cursor.zh.md](cursor.zh.md) |
 | WorkBuddy | `~/.workbuddy/mcp.json`（需在界面里点一次信任） | `CODEBUDDY.md` / `AGENTS.md` | [workbuddy.zh.md](workbuddy.zh.md) |
+| OpenWork | OpenWork Connect 面板 → MCP 注册 | agent rules 文件 | [openwork.zh.md](openwork.zh.md) |
 
 共用规则：[rules.zh.md](rules.zh.md)。共用技能：[`skills/`](../../skills/)。共用 launcher：[`scripts/bitcoffer-launch.sh`](../../scripts/bitcoffer-launch.sh)。
 

@@ -27,6 +27,7 @@ You do **not** need to know your vault UUID. The launcher resolves it; `BITCOFFE
 | Codex | `~/.codex/config.toml` | `AGENTS.md` | [codex.md](codex.md) |
 | Cursor | `~/.cursor/mcp.json` | `AGENTS.md` / `.cursor/rules/` | [cursor.md](cursor.md) |
 | WorkBuddy | `~/.workbuddy/mcp.json` (needs an explicit trust click) | `CODEBUDDY.md` / `AGENTS.md` | [workbuddy.md](workbuddy.md) |
+| OpenWork | OpenWork Connect dashboard → MCP registration | agent rules file | [openwork.md](openwork.md) |
 
 Shared rules: [rules.md](rules.md). Shared skills: [`skills/`](../../skills/). Shared launcher: [`scripts/bitcoffer-launch.sh`](../../scripts/bitcoffer-launch.sh).
 

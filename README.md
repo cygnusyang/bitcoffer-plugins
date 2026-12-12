@@ -10,7 +10,7 @@
 
 **Give your coding agent a password without ever showing it the password.**
 
-Bitcoffer keeps your passwords, API keys and tokens in an encrypted vault on your Mac. This repository is the **MCP server** that wires that vault into Claude Code, Cursor, Codex, WorkBuddy or any MCP host — the agent asks for a secret *by name*, and the value goes straight into the environment of the command it runs. It never enters the model context, a log file, or shell history.
+Bitcoffer keeps your passwords, API keys and tokens in an encrypted vault on your Mac. This repository is the **MCP server** that wires that vault into Claude Code, Cursor, Codex, WorkBuddy, OpenWork or any MCP host — the agent asks for a secret *by name*, and the value goes straight into the environment of the command it runs. It never enters the model context, a log file, or shell history.
 
 > This repository contains **only** the MCP launcher, shared skills and host paste packs. It contains **no application source code**. The Bitcoffer app itself is proprietary — download it from <https://ai.cygnusyang.top/bitcoffer/>.
 
@@ -152,6 +152,7 @@ Every document ships in English and Simplified Chinese; English is the source of
 | [CHANGELOG.md](CHANGELOG.md) | [CHANGELOG.zh.md](CHANGELOG.zh.md) |
 | [docs/agents/README.md](docs/agents/README.md) | [docs/agents/README.zh.md](docs/agents/README.zh.md) |
 | [docs/agents/claude-code.md](docs/agents/claude-code.md) | [claude-code.zh.md](docs/agents/claude-code.zh.md) |
+| [docs/agents/openwork.md](docs/agents/openwork.md) | [openwork.zh.md](docs/agents/openwork.zh.md) |
 | [docs/agents/codex.md](docs/agents/codex.md) | [codex.zh.md](docs/agents/codex.zh.md) |
 | [docs/agents/cursor.md](docs/agents/cursor.md) | [cursor.zh.md](docs/agents/cursor.zh.md) |
 | [docs/agents/workbuddy.md](docs/agents/workbuddy.md) | [workbuddy.zh.md](docs/agents/workbuddy.zh.md) |
