@@ -6,7 +6,7 @@
 
 Bitcoffer MCP 工具不见了、服务连不上、或在一台新机器上第一次用 bitcoffer 时，用本技能。按顺序过检查项，这是最快命中根因的顺序。
 
-下载：<https://ai.cygnusyang.top/bitcoffer/>
+下载：<https://bitcoffer.cygnusyang.top/>
 
 ## 诊断顺序
 
@@ -18,7 +18,7 @@ Bitcoffer MCP 工具不见了、服务连不上、或在一台新机器上第一
 test -x /Applications/Bitcoffer.app/Contents/Helpers/bitcoffer.app/Contents/MacOS/bitcoffer && echo OK || echo MISSING
 ```
 
-缺失 → 告诉用户从 <https://ai.cygnusyang.top/bitcoffer/> 安装 Bitcoffer App，装完再回来。
+缺失 → 告诉用户从 <https://bitcoffer.cygnusyang.top/> 安装 Bitcoffer App，装完再回来。
 
 **b. 库已存在**：
 

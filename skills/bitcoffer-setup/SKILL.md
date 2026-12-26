@@ -9,7 +9,7 @@ description: Diagnose and repair the Bitcoffer MCP connection — run when Bitco
 
 Use this skill when Bitcoffer MCP tools are missing, the server fails to connect, or you are using bitcoffer for the first time on a new machine. Work through the checks in order; that is the fastest way to hit the root cause.
 
-Download: <https://ai.cygnusyang.top/bitcoffer/>
+Download: <https://bitcoffer.cygnusyang.top/>
 
 ## Diagnostic order
 
@@ -21,7 +21,7 @@ Download: <https://ai.cygnusyang.top/bitcoffer/>
 test -x /Applications/Bitcoffer.app/Contents/Helpers/bitcoffer.app/Contents/MacOS/bitcoffer && echo OK || echo MISSING
 ```
 
-If missing → tell the user to install the Bitcoffer App from <https://ai.cygnusyang.top/bitcoffer/>, then come back.
+If missing → tell the user to install the Bitcoffer App from <https://bitcoffer.cygnusyang.top/>, then come back.
 
 **b. A vault already exists**:
 

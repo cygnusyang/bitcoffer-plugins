@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/cygnusyang/bitcoffer-plugins/security/advisories/new
     about: Report privately. Never open a public issue for a security problem — this project holds passwords.
   - name: Install the Bitcoffer app
-    url: https://ai.cygnusyang.top/bitcoffer/
+    url: https://bitcoffer.cygnusyang.top/
     about: The application itself (not this repository) lives there.

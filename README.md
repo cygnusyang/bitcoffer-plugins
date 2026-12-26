@@ -12,7 +12,7 @@
 
 Bitcoffer keeps your passwords, API keys and tokens in an encrypted vault on your Mac. This repository is the **MCP server** that wires that vault into Claude Code, Cursor, Codex, WorkBuddy, OpenWork or any MCP host — the agent asks for a secret *by name*, and the value goes straight into the environment of the command it runs. It never enters the model context, a log file, or shell history.
 
-> This repository contains **only** the MCP launcher, shared skills and host paste packs. It contains **no application source code**. The Bitcoffer app itself is proprietary — download it from <https://ai.cygnusyang.top/bitcoffer/>.
+> This repository contains **only** the MCP launcher, shared skills and host paste packs. It contains **no application source code**. The Bitcoffer app itself is proprietary — download it from <https://bitcoffer.cygnusyang.top/?utm_source=github-plugin>.
 
 ## The difference in one table
 
@@ -59,7 +59,7 @@ Values are **never returned** by any tool. A secret reaches a subprocess only th
 brew install --cask cygnusyang/bitcoffer/bitcoffer
 ```
 
-Or download the DMG from <https://ai.cygnusyang.top/bitcoffer/>. Recent Homebrew versions may require `brew trust cygnusyang/bitcoffer` first.
+Or download the DMG from <https://bitcoffer.cygnusyang.top/?utm_source=github-plugin>. Recent Homebrew versions may require `brew trust cygnusyang/bitcoffer` first.
 
 **2. Unlock once, and enable the escrow.** Open the app, unlock or create a vault, then go to **Settings → MCP / Agent collaboration** and enable **MCP unlock escrow**. Without it the MCP server cannot unlock the vault in the background. This is per machine and per user — redo it on every new Mac.
 

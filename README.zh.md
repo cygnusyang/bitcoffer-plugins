@@ -12,7 +12,7 @@
 
 Bitcoffer 把密码、API key 与 token 保存在 Mac 上的加密库里。本仓库是 **MCP server**：把这套库接到 Claude Code、Cursor、Codex、WorkBuddy 或任何 MCP 宿主上——agent 只按**名字**取密钥，值直接进入它要执行的那条命令的环境变量，不进入模型上下文，不进入日志，不进入 shell 历史。
 
-> 本仓库**只有** MCP launcher、共用 skill 和宿主配置包，**不含应用源码**。Bitcoffer 应用本体为专有软件，下载地址 <https://ai.cygnusyang.top/bitcoffer/>。
+> 本仓库**只有** MCP launcher、共用 skill 和宿主配置包，**不含应用源码**。Bitcoffer 应用本体为专有软件，下载地址 <https://bitcoffer.cygnusyang.top/?utm_source=github-plugin>。
 
 ## 一张表说清差别
 
@@ -59,7 +59,7 @@ launcher 在连接时解析 App 签名的二进制与本地库目录，所以配
 brew install --cask cygnusyang/bitcoffer/bitcoffer
 ```
 
-或从 <https://ai.cygnusyang.top/bitcoffer/> 下载 DMG。较新的 Homebrew 可能需要先执行 `brew trust cygnusyang/bitcoffer`。
+或从 <https://bitcoffer.cygnusyang.top/?utm_source=github-plugin> 下载 DMG。较新的 Homebrew 可能需要先执行 `brew trust cygnusyang/bitcoffer`。
 
 **2. 解锁一次并开启托管。** 打开应用，解锁或新建库，然后进 **设置 → MCP / Agent 协作**，开启 **MCP 解锁托管**。不开这个，MCP server 无法在后台解锁库。托管按机器、按用户生效——换新 Mac 要重做一次。
 

@@ -6,7 +6,7 @@
 
 Bitcoffer 是集中托管密码与密钥的本地网关（数据不离开本机）。本技能说明如何通过这些由本机 Bitcoffer App 提供的 MCP 工具使用凭据——**核心规则是「用密钥，不读密钥」**：凭据值只注入子进程环境，绝不进入模型上下文。
 
-下载：<https://ai.cygnusyang.top/bitcoffer/>
+下载：<https://bitcoffer.cygnusyang.top/>
 
 ## 何时使用
 
